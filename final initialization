@@ -1,0 +1,16 @@
+mkdir day7-ai-command-center
+cd day7-ai-command-center
+
+# Move your generated PDF into the folder
+mv ~/Downloads/day7_ai_command_center_brief.pdf .
+
+# Create README.md and prompt.md (paste the contents from above into each file)
+touch README.md prompt.md
+
+# Initialize Git and push
+git init
+git add README.md prompt.md day7_ai_command_center_brief.pdf
+git commit -m "Add Day 7 Personal AI Command Center workflow"
+git branch -M main
+git remote add origin https://github.com/<kaushikmane21-ops>/day7-ai-command-center.git
+git push -u origin main
